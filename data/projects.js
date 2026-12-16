@@ -48,7 +48,7 @@ window.BLOG_PROJECTS = [
     "post": "canli-mac-takip-bitirme-projesi",
     "name": "Canlı Maç Takip",
     "label": "Bitirme Projesi",
-    "description": "Marmara Üniversitesi bitirme projemiz olan, canlı skorları, fikstürleri, oyuncu istatistiklerini ve yapay zekâ destekli maç tahminlerini tek uygulamada sunan Android uygulaması. Kaynak kodunu GitHub'da yayımlamadım.",
+    "description": "Marmara Üniversitesi bitirme projem olan, canlı skorları, fikstürleri, oyuncu istatistiklerini ve yapay zekâ destekli maç tahminlerini tek uygulamada sunan Android uygulaması. Kaynak kodunu GitHub'da yayımlamadım.",
     "tech": [
       "Java",
       "Kotlin",

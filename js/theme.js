@@ -14,7 +14,7 @@
     try {
       localStorage.setItem(KEY, value);
     } catch (e) {
-
+      return;
     }
   }
 

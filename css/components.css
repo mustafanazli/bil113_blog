@@ -212,30 +212,6 @@
   border-color: var(--accent);
 }
 
-.field [aria-invalid="true"] {
-  border-color: var(--error);
-}
-
-.field-error {
-  min-height: 1.25em;
-  color: var(--error);
-  font-size: 0.875rem;
-}
-
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-}
-
-.contact-form .btn {
-  align-self: flex-start;
-}
-
-.form-status {
-  color: var(--success);
-}
-
 .filters {
   display: grid;
   gap: var(--space-3);

@@ -104,7 +104,6 @@ function projectCard(project) {
   if (project.label) body.append(el('p', 'project-label', project.label));
   const title = el('h2', 'card-title');
   if (project.post) {
-
     card.classList.add('card-link');
     const titleLink = el('a', '', project.name);
     titleLink.href = `post.html?id=${encodeURIComponent(project.post)}`;

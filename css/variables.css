@@ -15,7 +15,6 @@
   --tag-bg: #e9edf2;
   --tag-text: #3a4350;
   --error: #c0392b;
-  --success: #2e7d32;
   --focus: #f0a500;
 
   --font: "Segoe UI", Tahoma, Arial, sans-serif;
@@ -54,7 +53,6 @@
   --tag-bg: #313842;
   --tag-text: #d3d8de;
   --error: #ff8a80;
-  --success: #81c784;
   --shadow: none;
 
   color-scheme: dark;
