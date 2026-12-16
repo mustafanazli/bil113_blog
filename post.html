@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yazı | Mustafa Nazlı</title>
+  <meta name="description" content="Blog yazısı.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mustafa Nazlı">
+  <meta property="og:title" content="Yazı | Mustafa Nazlı">
+  <meta property="og:description" content="Blog yazısı.">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="theme-color" content="#1f3a5f">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/theme.js"></script>
+  <script src="data/posts.js" defer></script>
+  <script src="data/projects.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/render.js" defer></script>
+  <script src="js/search.js" defer></script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="post">
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Mustafa Nazlı</a>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Koyu temaya geç">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html" data-page="home">Ana Sayfa</a></li>
+          <li><a href="blog.html" data-page="blog">Blog</a></li>
+          <li><a href="projects.html" data-page="projects">Projeler</a></li>
+          <li><a href="about.html" data-page="about">Hakkımda</a></li>
+          <li><a href="contact.html" data-page="contact">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" tabindex="-1">
+    <div class="container narrow section" id="post-root" aria-live="polite">
+      <p class="muted">Yazı yükleniyor…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year>2026</span> Mustafa Nazlı</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/mustafanazli" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/mustafanazli/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:mustafanazli1137@gmail.com">mustafanazli1137@gmail.com</a></li>
+      </ul>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Sayfanın başına dön" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</body>
+</html>
